@@ -1,6 +1,6 @@
 Package: OSCA.intro
 Title: Introduction to OSCA
-Version: 1.17.1
+Version: 1.23.0
 Date: 2025-06-26
 Authors@R: c( 
         person('Robert', 'Amezquita', role = 'aut'), 
